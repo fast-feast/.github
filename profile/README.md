@@ -73,8 +73,7 @@ Fast Feast digitizes the entire ordering workflow: browse canteens and menus →
 
 This organization maintains **two separate repositories** that work together:
 
-| Repository | Description | Primary Stack |
-|------------|-------------|---------------|
+
 | Repository | Description | Primary Stack | Live URL |
 |------------|-------------|---------------|----------|
 | **fast-feast-frontend** | React SPA — the user-facing app | React 19, Vite 7, Tailwind CSS 3.4, Framer Motion 12 | [🔗 frontend-fastfeast.vercel.app](https://frontend-fastfeast.vercel.app) |
