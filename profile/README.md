@@ -1,7 +1,7 @@
 <div align="center">
   <br />
  
-  <img src="https://res.cloudinary.com/gdlprfjm/image/upload/v1784799809/icon-144x144_hsjx9v.png" alt="brand-logo" />
+  <img src="https://res.cloudinary.com/gdlprfjm/image/upload/v1784800546/copy_of_fastfeast-favicon-512_thxgkx.png" alt="brand-logo" />
   <h1> Fast Feast</h1>
   <p><strong>Smart Canteen Food Ordering Platform — Skip the Queue, Not the Flavor</strong></p>
   <br />
